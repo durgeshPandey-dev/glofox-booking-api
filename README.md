@@ -1,5 +1,5 @@
 # Glofox Booking API
-
+Glofox is a saas platform for boutiques, studios, and gyms which allows business owners to manage their courses, classes, members, memberships etc.
 ## Overview
 
 This project implements a simple RESTful API to create classes and book sessions.
